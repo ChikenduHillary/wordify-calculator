@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "wordify-app",
-    "slug": "wordify-app",
+    "name": "Wordify",
+    "slug": "wordify-calculator",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F0EA",
     "ios": {
       "supportsTablet": true
     },
